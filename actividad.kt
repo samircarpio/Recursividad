@@ -1,4 +1,4 @@
-fun suma ( n:int ) : int
+Fun suma ( n:int ) : int
 { 
   if ( n==0 )
   {
@@ -9,7 +9,8 @@ fun suma ( n:int ) : int
     return n + suma( n-1 9
   }
 }
-fun main ()
+
+Fun main ()
 {
   println(suma(s))
 }
